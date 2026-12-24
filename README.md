@@ -39,4 +39,4 @@ Jika ETA kurang dari 60 detik, peringatan dini aktif.
 
 ## 🔗 Link
 - Video YouTube: [isi link]
-- Simulasi Wokwi: [isi link]
+- Simulasi Wokwi: https://wokwi.com/projects/483463793048962049
