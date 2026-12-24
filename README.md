@@ -16,7 +16,7 @@ Air dapat meluap karena pemantauan manual terlambat. Sistem ini memantau level a
 ## 🔧 Komponen
 | Komponen | Pin | Fungsi |
 |---|---|---|
-| ESP32 s-3 | - | Pengendali utama dan Wi-Fi |
+| ESP32-S3 | - | Pengendali utama dan Wi-Fi |
 | HC-SR04 | Trig 15, Echo 2 | Mengukur level air |
 | LED | GPIO 5 | Indikator visual |
 | Buzzer | GPIO 18 | Alarm suara |
