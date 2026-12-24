@@ -1,4 +1,4 @@
-# KELOMPOK-6_SISTEM-TERTANAM_TUGAS-BESAR
+# KELOMPOK 6_SISTEM TERTANAM_TUGAS BESAR
 
 # Implementasi FreeRTOS pada Sistem Deteksi Level Air Otomatis
 Dengan indikator LED, buzzer, dan prediksi peringatan dini (AI)
@@ -26,7 +26,9 @@ Air dapat meluap karena pemantauan manual terlambat. Sistem ini memantau level a
 |---|---|---|---|
 | TaskSensor | 3 | 1 | Membaca sensor tiap 1 detik |
 | TaskAI | 2 | 1 | Memprediksi waktu air mencapai ambang |
-| TaskLogicTelegram | 1 | 0 | Mengatur LED, buzzer, dan Telegram |
+| TaskAlarm | 2 | 1 | Mengatur LED dan buzzer |
+| TaskTelegram | 1 | 0 | Mengirim notifikasi Telegram |
+| TaskMonitor | 1 | 1 | Menampilkan status di Serial Monitor |
 
 Data antar-task dikirim lewat `queueJarak` dan `queueHasil`.
 
